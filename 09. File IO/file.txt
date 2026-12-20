@@ -1,0 +1,4 @@
+Hello, this is a sample file for Python File IO practice.
+Twinkle twinkle little star,
+How I wonder what you are.
+Python is fun to learn.
